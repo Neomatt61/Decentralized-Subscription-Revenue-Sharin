@@ -120,7 +120,6 @@
     }))
   )
 )
-
 ;; Add stakeholder with revenue share percentage
 (define-public (add-stakeholder (stakeholder principal) (share-percentage uint))
   (let ((provider tx-sender))
