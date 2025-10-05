@@ -240,7 +240,6 @@
     (ok true)
   )
 )
-
 ;; Distribute to stakeholders
 (define-public (distribute-to-stakeholder (stakeholder principal) (amount uint))
   (let (
