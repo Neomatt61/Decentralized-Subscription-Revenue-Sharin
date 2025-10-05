@@ -279,7 +279,6 @@
     (as-contract (stx-transfer? balance tx-sender stakeholder))
   )
 )
-
 ;; Cancel subscription
 (define-public (cancel-subscription (provider principal))
   (let (
