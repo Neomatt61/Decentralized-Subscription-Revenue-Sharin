@@ -188,7 +188,6 @@
     (ok true)
   )
 )
-
 ;; Renew subscription
 (define-public (renew-subscription (provider principal) (current-time uint))
   (let (
