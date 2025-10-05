@@ -268,7 +268,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw earnings
 (define-public (withdraw)
   (let (
