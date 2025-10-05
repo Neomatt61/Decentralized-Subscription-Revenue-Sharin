@@ -219,7 +219,6 @@
     (ok true)
   )
 )
-
 ;; Private function to distribute revenue
 (define-private (distribute-revenue (provider principal) (amount uint))
   (let (
