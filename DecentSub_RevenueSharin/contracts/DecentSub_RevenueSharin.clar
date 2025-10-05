@@ -42,7 +42,6 @@
     total-earned: uint
   }
 )
-
 ;; Subscription plans
 (define-map subscription-plans
   { provider: principal, plan-id: uint }
