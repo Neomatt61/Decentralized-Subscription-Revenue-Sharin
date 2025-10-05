@@ -135,7 +135,6 @@
     ))
   )
 )
-
 ;; Create subscription plan
 (define-public (create-subscription-plan (name (string-ascii 50)) (price uint))
   (let (
